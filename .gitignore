@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# pytest
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Test Reports (auto-generated)
+reports/
+!reports/.gitkeep
+*.html
+*.xml
+
+# Logs (auto-generated)
+logs/
+!logs/.gitkeep
+*.log
+
+# Screenshots (auto-generated)
+screenshots/
+!screenshots/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Appium Apps
+apps/android/*.apk
+apps/ios/*.app
+apps/ios/*.ipa
+!apps/android/.gitkeep
+!apps/ios/.gitkeep
+
+# Temporary verification scripts
+verify_*.py

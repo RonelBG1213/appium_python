@@ -1,0 +1,6 @@
+pytest
+Appium-Python-Client
+pytest-xdist
+pytest-html
+pytest-metadata
+pillow
